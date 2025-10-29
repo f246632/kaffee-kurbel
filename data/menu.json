@@ -1,0 +1,110 @@
+{
+  "cafe_name": "Kaffee Kurbel",
+  "menu_sections": [
+    {
+      "section": "Kaffee & Espresso",
+      "items": [
+        {
+          "name": "Espresso",
+          "description": "Klassischer italienischer Espresso",
+          "price": "2.50€"
+        },
+        {
+          "name": "Cappuccino",
+          "description": "Espresso mit aufgeschäumter Milch",
+          "price": "3.50€"
+        },
+        {
+          "name": "Flat White",
+          "description": "Doppelter Espresso mit Mikroschaum",
+          "price": "3.80€"
+        },
+        {
+          "name": "Latte Macchiato",
+          "description": "Geschichteter Milchkaffee",
+          "price": "3.80€"
+        },
+        {
+          "name": "Filterkaffee",
+          "description": "Handgebrühter Filterkaffee",
+          "price": "3.20€"
+        }
+      ]
+    },
+    {
+      "section": "Tee & Alternativen",
+      "items": [
+        {
+          "name": "Große Auswahl an Teesorten",
+          "description": "Schwarztee, Grüntee, Kräutertee, Früchtetee",
+          "price": "3.00€"
+        },
+        {
+          "name": "Chai Latte",
+          "description": "Würziger Chai mit aufgeschäumter Milch",
+          "price": "4.00€"
+        },
+        {
+          "name": "Matcha Latte",
+          "description": "Grüner Matcha mit Milch",
+          "price": "4.50€"
+        },
+        {
+          "name": "Heiße Schokolade",
+          "description": "Cremige heiße Schokolade",
+          "price": "3.80€"
+        }
+      ]
+    },
+    {
+      "section": "Frühstück & Snacks",
+      "items": [
+        {
+          "name": "Hausgemachter Kuchen",
+          "description": "Täglich wechselnde Auswahl",
+          "price": "ab 3.50€"
+        },
+        {
+          "name": "Croissant",
+          "description": "Butter-Croissant",
+          "price": "2.50€"
+        },
+        {
+          "name": "Bagel mit Aufstrich",
+          "description": "Verschiedene Aufstriche verfügbar",
+          "price": "4.50€"
+        },
+        {
+          "name": "Frühstück",
+          "description": "Frische Brötchen, Aufschnitt, Käse, Marmelade",
+          "price": "ab 6.50€"
+        }
+      ]
+    },
+    {
+      "section": "Kalte Getränke",
+      "items": [
+        {
+          "name": "Iced Coffee",
+          "description": "Kaltgebrühter Kaffee auf Eis",
+          "price": "4.00€"
+        },
+        {
+          "name": "Cold Brew",
+          "description": "24 Stunden kalt gebrühter Kaffee",
+          "price": "4.50€"
+        },
+        {
+          "name": "Hausgemachte Limonade",
+          "description": "Wechselnde Sorten",
+          "price": "3.50€"
+        }
+      ]
+    }
+  ],
+  "special_notes": [
+    "Pflanzliche Milchalternativen verfügbar (Hafer, Soja, Mandel)",
+    "Glutenfreie Optionen auf Anfrage",
+    "Too Good To Go Partner - rettet gute Lebensmittel"
+  ]
+}

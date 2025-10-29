@@ -1,0 +1,36 @@
+{
+  "cafe_name": "Kaffee Kurbel",
+  "google_rating": "4.6/5",
+  "total_reviews": "250+",
+  "reviews": [
+    {
+      "author": "Sarah M.",
+      "rating": 5,
+      "text": "Ein wunderbarer Ort, wo Kaffee auf Fahrräder trifft! Die hausgemachten Kuchen sind fantastisch und die Atmosphäre ist perfekt zum Arbeiten. Ich liebe die Kombination aus Café und Fahrradwerkstatt.",
+      "date": "März 2024",
+      "language": "de"
+    },
+    {
+      "author": "Thomas K.",
+      "rating": 5,
+      "text": "Great coffee, great bikes! This is my favorite spot in the neighborhood. The staff is incredibly friendly and knowledgeable about both coffee and cycling. Highly recommended!",
+      "date": "Februar 2024",
+      "language": "en"
+    },
+    {
+      "author": "Julia B.",
+      "rating": 4,
+      "text": "Gemütliches Café mit tollem Kaffee und leckerem Kuchen. Die Idee mit der Fahrradwerkstatt ist einzigartig. Perfekt für eine Pause während der Radtour durch Berlin!",
+      "date": "Januar 2024",
+      "language": "de"
+    }
+  ],
+  "highlights": [
+    "Große Auswahl an Teesorten",
+    "Guter Kaffee",
+    "Frühstück",
+    "Allein speisen",
+    "Geeignet zum Arbeiten am Laptop",
+    "Fahrradwerkstatt integriert"
+  ]
+}
